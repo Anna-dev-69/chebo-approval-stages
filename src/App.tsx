@@ -1,24 +1,20 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import "./App.css";
+import Header from "./components/header/Header";
+import CoordinationRoute from "./components/coordination-route/CoordinationRoute";
+import Observers from "./components/observers/Observers";
 
 function App() {
+  const [currentStep, setCurrentStep] = useState(0);
+
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header currentStep={currentStep} />
+      <div>
+        <CoordinationRoute onCurrentStep={setCurrentStep} />
+      </div>
+
+      <Observers />
     </div>
   );
 }

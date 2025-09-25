@@ -1,0 +1,105 @@
+.DepartmentCard {
+  border: 1px solid #a4f4cf;
+  background: #ecfdf566;
+
+  width: 500px;
+  min-height: 66px;
+
+  border-radius: 12px;
+  padding: 13px;
+  gap: 5px;
+  display: flex;
+
+  flex-direction: column;
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__name {
+    font-weight: 600;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 20px;
+    vertical-align: middle;
+    color: #101828;
+  }
+
+  &__status {
+    display: flex;
+    align-items: center;
+    width: 118px;
+    height: 40px;
+
+    border-radius: 33554400px;
+    padding: 10px;
+    gap: 10px;
+    background: #f9fafb;
+    color: #4a5565;
+    border: 1px solid #e5e7eb;
+    font-weight: 400;
+    font-size: 10.14px;
+    line-height: 13.75px;
+    vertical-align: middle;
+  }
+
+  &__container-status-users {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  &__users {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 81px;
+    height: 20px;
+
+    & button {
+      border: none;
+      background-color: transparent;
+      cursor: pointer;
+      & img {
+        transition: transform 0.3s ease;
+      }
+    }
+
+    & p {
+      font-weight: 400;
+      font-size: 11.25px;
+      line-height: 16px;
+      text-align: center;
+      vertical-align: middle;
+      color: #4a5565;
+    }
+  }
+
+  &_ul {
+    width: 100%;
+    border: 1px solid rgba(128, 128, 128, 0.308);
+
+    border-radius: 1rem;
+    padding: 1rem;
+
+    & li {
+      display: flex;
+      justify-content: space-between;
+
+      & div {
+        font-size: 0.8rem;
+      }
+    }
+  }
+
+  &__check {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: rgb(0, 201, 80);
+  }
+}

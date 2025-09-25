@@ -1,0 +1,142 @@
+{
+  "structure": [
+    {
+      "order": 1,
+      "group": 1,
+      "role": null,
+      "condition": null,
+      "is_auto": false,
+      "required_fields": [],
+      "approval_policy": "any",
+      "stage_status": "approved",
+      "group_name": "Отдел снабжения",
+      "users": [
+        {
+          "user_id": 5,
+          "full_name": "Захаров Андрей",
+          "email": "test4@chebo.ru",
+          "order": 1,
+          "status": "approved",
+          "acted_at": "2025-09-20T19:28:08.309448+00:00",
+          "comment": "Утвержден через UI"
+        }
+      ],
+      "is_active": false
+    },
+    {
+      "order": 2,
+      "group": 2,
+      "role": null,
+      "condition": null,
+      "is_auto": false,
+      "required_fields": [],
+      "approval_policy": "any",
+      "stage_status": "approved",
+      "group_name": "Утверждение оплаты",
+      "users": [
+        {
+          "user_id": 6,
+          "full_name": "Васильев Сергей",
+          "email": "test5@chebo.ru",
+          "order": 2,
+          "status": "approved",
+          "acted_at": "2025-09-20T19:29:37.961663+00:00",
+          "comment": "Утвержден через UI"
+        }
+      ],
+      "is_active": false
+    },
+    {
+      "order": 3,
+      "group": 3,
+      "role": null,
+      "condition": null,
+      "is_auto": false,
+      "required_fields": ["paid_date", "payment_order_number", "is_paid"],
+      "approval_policy": "any",
+      "stage_status": "in_progress",
+      "group_name": "Оплата счетов",
+      "users": [
+        {
+          "user_id": 7,
+          "full_name": "Григорьева Светлана",
+          "email": "test6@chebo.ru",
+          "order": 3,
+          "status": "approved",
+          "acted_at": "2025-09-20T19:30:43.119525+00:00",
+          "comment": "Утвержден через UI"
+        }
+      ],
+      "is_active": false
+    },
+    {
+      "order": 4,
+      "group": 1,
+      "role": null,
+      "condition": null,
+      "is_auto": false,
+      "required_fields": [],
+      "approval_policy": "any",
+      "stage_status": "pending",
+      "group_name": "Отдел снабжения",
+      "users": [
+        {
+          "user_id": 5,
+          "full_name": "Захаров Андрей",
+          "email": "test4@chebo.ru",
+          "order": 1,
+          "status": "approved",
+          "acted_at": "2025-09-20T19:28:08.309448+00:00",
+          "comment": "Утвержден через UI"
+        }
+      ],
+      "is_active": false
+    },
+    {
+      "order": 6,
+      "group": 4,
+      "role": null,
+      "condition": null,
+      "is_auto": false,
+      "required_fields": [],
+      "approval_policy": "any",
+      "stage_status": "pending",
+      "group_name": "Склад Центральный",
+      "users": [
+        {
+          "user_id": 8,
+          "full_name": "Кто-то со склада центральный",
+          "email": "test7@chebo.ru",
+          "order": 4,
+          "status": "approved",
+          "acted_at": "2025-09-20T19:34:29.853035+00:00",
+          "comment": "Утвержден через UI"
+        },
+        {
+          "user_id": 9,
+          "full_name": "Павел Вторкин",
+          "email": "test8@chebo.ru",
+          "order": 4,
+          "status": "pending",
+          "acted_at": null,
+          "comment": null
+        }
+      ],
+      "is_active": true
+    }
+  ],
+  "watchers": [
+    {
+      "user_id": 4,
+      "full_name": "Баранов Данил",
+      "email": "test2@chebo.ru",
+      "added_at": "2025-09-20T19:32:05.973749+00:00"
+    },
+    {
+      "user_id": 1,
+      "full_name": "Михайлов Сергей",
+      "email": "it@chebo.ru",
+      "added_at": "2025-09-20T19:33:44.231366+00:00"
+    }
+  ]
+}
